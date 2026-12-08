@@ -1,6 +1,9 @@
 {
   "name": "slopsight",
-  "owner": { "name": "faisaln-source" },
+  "owner": {
+    "name": "faisaln-source"
+  },
+  "description": "Design review skills that keep AI-built websites from looking AI-made.",
   "plugins": [
     {
       "name": "slopsight",
