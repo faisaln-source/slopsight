@@ -16,7 +16,16 @@ The full list is in [skills/slopsight/SKILL.md](skills/slopsight/SKILL.md).
 
 ## Install
 
-### Claude Code, for all your projects
+### Claude Code plugin (easiest)
+
+Run these two commands inside Claude Code:
+
+```
+/plugin marketplace add faisaln-source/slopsight
+/plugin install slopsight@slopsight
+```
+
+### Claude Code, manual copy for all your projects
 
 ```sh
 git clone https://github.com/faisaln-source/slopsight.git

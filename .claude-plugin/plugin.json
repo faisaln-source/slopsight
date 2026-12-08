@@ -1,0 +1,10 @@
+{
+  "name": "slopsight",
+  "version": "1.0.0",
+  "description": "30 patterns that make a website or app UI look AI-generated, and what to build instead.",
+  "author": { "name": "faisaln-source" },
+  "homepage": "https://github.com/faisaln-source/slopsight",
+  "repository": "https://github.com/faisaln-source/slopsight",
+  "license": "MIT",
+  "keywords": ["design", "ui", "frontend", "ai-slop", "landing-page", "copywriting"]
+}

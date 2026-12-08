@@ -1,0 +1,11 @@
+{
+  "name": "slopsight",
+  "owner": { "name": "faisaln-source" },
+  "plugins": [
+    {
+      "name": "slopsight",
+      "source": "./",
+      "description": "30 patterns that make a website or app UI look AI-generated, and what to build instead."
+    }
+  ]
+}
