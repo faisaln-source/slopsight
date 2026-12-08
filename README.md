@@ -1,5 +1,7 @@
 # Unvibe Design
 
+![Unvibe Design: 30 patterns that make a site look AI-made, and what to build instead](assets/banner.svg)
+
 A skill for Claude Code (and other agents that read `SKILL.md` files) that keeps generated websites from looking AI-made.
 
 It gives the agent a checklist of 30 patterns that have become signs of a "vibecoded" site, such as purple gradients, emoji icons, rows of three feature cards, fake testimonials and glowing blobs. For each one it says what to do instead. The agent applies the list while building and checks the result before handing it over.
