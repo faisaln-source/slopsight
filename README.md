@@ -25,6 +25,13 @@ Run these two commands inside Claude Code:
 /plugin install slopsight@slopsight
 ```
 
+Or from any terminal (this also works if you use Claude Code inside VS Code, where `/plugin` is not available):
+
+```sh
+claude plugin marketplace add faisaln-source/slopsight
+claude plugin install slopsight@slopsight
+```
+
 ### Claude Code, manual copy for all your projects
 
 ```sh
