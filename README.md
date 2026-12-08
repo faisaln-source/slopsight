@@ -1,6 +1,6 @@
-# Unvibe Design
+# Design Tells
 
-![Unvibe Design: 30 patterns that make a site look AI-made, and what to build instead](assets/banner.svg)
+![Design Tells: 30 patterns that make a site look AI-made, and what to build instead](assets/banner.svg)
 
 A skill for Claude Code (and other agents that read `SKILL.md` files) that keeps generated websites from looking AI-made.
 
@@ -12,29 +12,29 @@ It gives the agent a checklist of 30 patterns that have become signs of a "vibec
 - **Copy:** em dashes, fake testimonials, "It's not X, it's Y", vague checkmark bullets, reflexive three-tier pricing.
 - **Completeness:** real product screenshots or demos, Terms of Service, Privacy Policy.
 
-The full list is in [skills/unvibe-design/SKILL.md](skills/unvibe-design/SKILL.md).
+The full list is in [skills/designtells/SKILL.md](skills/designtells/SKILL.md).
 
 ## Install
 
 ### Claude Code, for all your projects
 
 ```sh
-git clone https://github.com/faisaln-source/unvibe-design.git
+git clone https://github.com/faisaln-source/designtells.git
 mkdir -p ~/.claude/skills
-cp -r unvibe-design/skills/unvibe-design ~/.claude/skills/
+cp -r designtells/skills/designtells ~/.claude/skills/
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/faisaln-source/unvibe-design.git
+git clone https://github.com/faisaln-source/designtells.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse unvibe-design\skills\unvibe-design "$HOME\.claude\skills\"
+Copy-Item -Recurse designtells\skills\designtells "$HOME\.claude\skills\"
 ```
 
 ### Claude Code, for one project
 
-Copy `skills/unvibe-design` into `.claude/skills/` inside that project and commit it, so everyone on the team gets it.
+Copy `skills/designtells` into `.claude/skills/` inside that project and commit it, so everyone on the team gets it.
 
 ### Other agents
 
@@ -45,7 +45,7 @@ Copy `skills/unvibe-design` into `.claude/skills/` inside that project and commi
 The skill loads by itself when you ask for a website, landing page, dashboard or screen. You can also call it directly:
 
 ```
-/unvibe-design review the landing page in src/pages/index.tsx
+/designtells review the landing page in src/pages/index.tsx
 ```
 
 ## Contributing

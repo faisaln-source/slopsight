@@ -1,9 +1,9 @@
 ---
-name: unvibe-design
+name: designtells
 description: Checklist of 30 patterns that make a website or app UI look AI-generated ("vibecoded"), with what to do instead. Use whenever building, redesigning, reviewing or writing copy for a website, landing page, dashboard or app screen, and when the user says a page looks generic, templated or AI-made.
 ---
 
-# Unvibe Design
+# Design Tells
 
 Apply this list to every website or UI you build, redesign or review. None of these patterns is wrong on its own. The problem is reaching for them by default, all at once, without a reason tied to the product.
 
